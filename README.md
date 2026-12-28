@@ -144,6 +144,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [OpenML](https://www.openml.org/) – Open datasets and benchmarks for ML experiments.
 - [Google Dataset Search](https://datasetsearch.research.google.com/) – Search engine for public datasets.
 - [World Bank Open Data](https://data.worldbank.org/) – Global development and economic data.
+- [India Election Results Open Data (ChunavUpdate.com)](https://chunavupdate.com/en/open-data/) – 107 CC BY 4.0 JSON datasets and CSV tables from official ECI & SEC records (1951–2026), with [GitHub](https://github.com/chunavupdate/india-election-results-open-data), [Zenodo DOI](https://doi.org/10.5281/zenodo.25494139), and [Figshare DOI](https://doi.org/10.6084/m9.figshare.35501458).
 
 ## Learning Resources
 

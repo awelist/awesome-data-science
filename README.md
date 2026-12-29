@@ -1,35 +1,36 @@
-# Awesome Data Science [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome)
+# Awesome Data Science
 
-[![DOI](https://zenodo.org/badge/1115462597.svg)](https://doi.org/10.5281/zenodo.19673261) <br />
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1115462597.svg)](https://doi.org/10.5281/zenodo.19673261)
+
+## Table of Contents
+
+- [Foundations & References](#foundations-references)
+- [Programming Languages](#programming-languages)
+- [Data Wrangling & ETL](#data-wrangling-etl)
+- [Exploratory Data Analysis](#exploratory-data-analysis)
+- [Visualization](#visualization)
+- [Statistics & Probability](#statistics-probability)
+- [Machine Learning](#machine-learning)
+- [Deep Learning](#deep-learning)
+- [Time Series & Forecasting](#time-series-forecasting)
+- [Big Data & Distributed Computing](#big-data-distributed-computing)
+- [Databases & Storage](#databases-storage)
+- [MLOps & Production](#mlops-production)
+- [Notebooks & Experimentation](#notebooks-experimentation)
+- [Datasets & Open Data](#datasets-open-data)
+- [Learning Resources](#learning-resources)
+  - [Tutorials](#tutorials)
+  - [Guides](#guides)
+  - [Courses](#courses)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of tools, libraries, platforms, datasets, workflows, and learning resources for **data science**, spanning data collection, analysis, visualization, machine learning, and production analytics.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
-
-## Contents
-
-- [Foundations & References](#foundations--references)
-- [Programming Languages](#programming-languages)
-- [Data Wrangling & ETL](#data-wrangling--etl)
-- [Exploratory Data Analysis](#exploratory-data-analysis)
-- [Visualization](#visualization)
-- [Statistics & Probability](#statistics--probability)
-- [Machine Learning](#machine-learning)
-- [Deep Learning](#deep-learning)
-- [Time Series & Forecasting](#time-series--forecasting)
-- [Big Data & Distributed Computing](#big-data--distributed-computing)
-- [Databases & Storage](#databases--storage)
-- [MLOps & Production](#mlops--production)
-- [Notebooks & Experimentation](#notebooks--experimentation)
-- [Datasets & Open Data](#datasets--open-data)
-- [Learning Resources](#learning-resources)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Foundations & References
 
@@ -147,16 +148,19 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Learning Resources
 
 ### Tutorials
+
 - [Kaggle Learn](https://www.kaggle.com/learn) – Hands-on micro-courses in data science.
 - [DataCamp](https://www.datacamp.com/) – Interactive courses for data science skills.
 - [Coursera Data Science](https://www.coursera.org/) – University-backed data science programs.
 
 ### Guides
+
 - [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/) – Comprehensive guide to Python data tools.
 - [Google ML Crash Course](https://developers.google.com/machine-learning/crash-course) – Practical intro to ML concepts.
 - [The Data Science Lifecycle](https://www.ibm.com/topics/data-science) – Overview of end-to-end data science workflows.
 
 ### Courses
+
 - *Applied Data Science* – End-to-end data analysis and modeling.
 - *Machine Learning Engineering* – Production ML systems and MLOps.
 - *Statistics for Data Science* – Probability and inference foundations.
